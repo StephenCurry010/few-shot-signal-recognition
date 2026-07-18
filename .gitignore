@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data & Models
+*.pkl
+*.pth
+*.h5
+*.hdf5
+*.tar.gz
+*.zip
+*.tar.bz2
+data/
+outputs/
+checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large files
+*.mp3
+*.mp4
+*.wav
+*.png
+*.jpg
+!signal_ppt/assets/*.png
+
+# Logs
+*.log
+logs/
+
+# Temp
+/tmp/
+temp/
+*.tmp

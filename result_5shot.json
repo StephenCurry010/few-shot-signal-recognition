@@ -1,0 +1,22 @@
+{
+  "few_shot_k": 5,
+  "best_acc": 58.199999999999996,
+  "per_class": {
+    "BPSK": 43.5,
+    "QPSK": 94.0,
+    "AM-DSB": 55.50000000000001,
+    "WBFM": 28.000000000000004,
+    "GFSK": 70.0
+  },
+  "epochs": 15,
+  "snr_target": 10,
+  "train_pool_per_class": 500,
+  "test_per_class": 200,
+  "classes": [
+    "BPSK",
+    "QPSK",
+    "AM-DSB",
+    "WBFM",
+    "GFSK"
+  ]
+}
